@@ -1,5 +1,4 @@
-# Rest_Api Reference
-The Rest_Api object defines all of the URL mappings and controls how the output should be formatted.
+The Rest_Api class defines all of the URL mappings and controls how the output should be formatted.
 
 # Methods
 * [__construct](#user-content-__construct)
